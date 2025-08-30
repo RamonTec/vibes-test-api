@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "name": "Auriculares Pro",
+    "price": 129.99,
+    "description": "Cancelación activa de ruido.",
+    "imageUrl": "https://picsum.photos/seed/1/400/300",
+    "stock": 12
+  },
+  {
+    "id": "2",
+    "name": "Teclado Mecánico",
+    "price": 89.5,
+    "description": "Switches táctiles.",
+    "imageUrl": "https://picsum.photos/seed/2/400/300",
+    "stock": 8
+  }
+]
