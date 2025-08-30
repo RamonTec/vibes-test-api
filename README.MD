@@ -12,7 +12,7 @@ La API permite realizar operaciones sobre productos:
 - Listar todos los productos.  
 - Obtener un producto por ID.
 
-Se implementó un **router dedicado (`/api/v1/products`)** y middlewares para saneamiento y validación de la data entrante.
+Se implementó un **router dedicado (`/products`)** y middlewares para saneamiento y validación de la data entrante.
 
 ---
 
